@@ -1,0 +1,245 @@
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+  background-color: #fff;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+  padding: 1.2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.tabs button {
+  background-color: #2f5ef7;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tabs button:hover {
+  background-color: #2248c7;
+}
+
+.tabs button.active {
+  background-color: #1b36a7;
+}
+
+/* ===== CONTEÚDO ===== */
+main {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem 3rem;
+}
+
+/* ===== CARDS ===== */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  width: 440px;
+  padding: 1.2rem;
+  border-left: 6px solid transparent;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* ===== PARTE 1 ===== */
+.card.masculino {
+  border-left: 6px solid #3498db;
+}
+
+.card.feminino {
+  border-left: 6px solid #e74c3c;
+}
+
+.card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 1rem;
+  border: 2px solid #eee;
+}
+
+.card .info {
+  flex: 1;
+  text-align: left;
+}
+
+h2 {
+  margin: 0 0 0.3rem;
+  font-size: 1.2rem;
+  color: #2c3e50;
+}
+
+.salario {
+  color: #27ae60;
+  font-weight: bold;
+  margin: 0.2rem 0;
+  font-size: 1rem;
+}
+
+.profissao {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.info p {
+  margin: 2px 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.info p strong {
+  display: inline-block;
+  width: 80px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* ===== PARTE 2 (ESTATÍSTICAS) ===== */
+#parte2 .cards-container {
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* === CARD ROXO === */
+.card.roxa {
+  background: #fff;
+  border-left: 5px solid #9b59b6;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  width: 340px;
+  padding: 1.3rem 1.5rem;
+  text-align: left;
+}
+
+.card.roxa h3 {
+  font-size: 0.95rem;
+  color: #9b59b6;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.card.roxa .media {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* === BLOCO COM OS DOIS CARDS === */
+.cards-duplos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+/* === CARD AZUL E VERMELHO === */
+.card.estatistica {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  width: 420px;
+  padding: 1rem 1.3rem;
+  border-left: 5px solid transparent;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.card.estatistica img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #eee;
+}
+
+.card.estatistica .info {
+  flex: 1;
+  text-align: left;
+}
+
+.card.estatistica h3 {
+  font-size: 1rem;
+  color: #2c3e50;
+  margin-bottom: 0.3rem;
+}
+
+.card.estatistica p {
+  margin: 0.15rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.card.estatistica p strong {
+  color: #111;
+  font-weight: 700;
+}
+
+.card.azul {
+  border-left-color: #3498db;
+}
+
+.card.vermelho {
+  border-left-color: #e74c3c;
+}
+
+/* ===== ABA ===== */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 900px) {
+  .cards-duplos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card.estatistica,
+  .card.roxa {
+    width: 90%;
+  }
+}

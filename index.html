@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto Pessoas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="tabs">
+      <button id="btnParte1" class="active">Parte 1 - Listar Todos</button>
+      <button id="btnParte2">Parte 2 - Calcular Estatísticas</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="parte1" class="tab-content active">
+      <div class="cards-container" id="listaPessoas"></div>
+    </section>
+
+    <section id="parte2" class="tab-content">
+      <div class="cards-container" id="estatisticas"></div>
+    </section>
+  </main>
+
+  <script src="pessoas.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
